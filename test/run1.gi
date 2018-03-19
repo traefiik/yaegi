@@ -7,3 +7,5 @@ func g(i, j int) int { return i + j }
 func main() {
 	println(g(f()))
 }
+// Output:
+// 5
