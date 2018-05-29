@@ -5,8 +5,6 @@ import (
 	"net/http"
 )
 
-var v string = "v1.0"
-
 type Middleware struct {
 	Name string
 }
