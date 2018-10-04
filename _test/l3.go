@@ -1,6 +1,6 @@
 package main
 
-func myprint(i int) { println(i) }
+//func myprint(i int) { println(i) }
 
 func main() {
 	for a := 0; a < 20000000; a++ {
