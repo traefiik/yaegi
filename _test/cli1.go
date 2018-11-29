@@ -21,7 +21,7 @@ func client() {
 
 func server(ready chan bool) {
 	http.HandleFunc("/", func(w http.ResponseWriter, r *http.Request) {
-		fmt.Fprint(w, "Welcome to my website! ")
+		fmt.Fprint(w, "Welcome to my website!")
 	})
 
 	go http.ListenAndServe(":8080", nil)
@@ -34,3 +34,6 @@ func main() {
 	<-ready
 	client()
 }
+
+// Output:
+// Welcome to my website!
