@@ -27,6 +27,12 @@ func main() {
 	e %= 'g'
 	fmt.Printf("e: %v %T", e, e)
 	fmt.Println()
+
+	fmt.Println(a > b)
+	fmt.Println(a >= b)
+	fmt.Println(a < b)
+	fmt.Println(a <= b)
+	fmt.Println(b == d)
 }
 
 // Output:
@@ -35,3 +41,8 @@ func main() {
 // c: 11742 int32
 // d: 1 int32
 // e: 11 int32
+// true
+// true
+// false
+// false
+// false
