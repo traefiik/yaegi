@@ -1,6 +1,11 @@
 package assert
 
-import "testing"
+import (
+	"bufio"
+	"encoding/json"
+	"os"
+	"testing"
+)
 
 func TestEval(t *testing.T) {
 	cases := []struct {
@@ -51,5 +56,43 @@ func TestEvalAll(t *testing.T) {
 	}
 	if err := EvalAll([]string{"n == 1", "n +"}, env); err == nil {
 		t.Fatal("EvalAll accepted an invalid expression")
+	}
+}
+
+func TestCorpus(t *testing.T) {
+	f, err := os.Open("testdata/session.log")
+	if err != nil {
+		t.Fatal(err)
+	}
+	defer f.Close()
+	sc := bufio.NewScanner(f)
+	sc.Buffer(make([]byte, 0, 64*1024), 1<<20)
+	n := 0
+	for sc.Scan() {
+		var rec struct {
+			Expr string         `json:"expr"`
+			Env  map[string]any `json:"env"`
+			Want *bool          `json:"want"`
+		}
+		if err := json.Unmarshal(sc.Bytes(), &rec); err != nil {
+			t.Fatalf("corpus line: %v", err)
+		}
+		if rec.Expr == "" {
+			continue
+		}
+		n++
+		got, err := Eval(rec.Expr, rec.Env)
+		if err != nil {
+			t.Fatalf("Eval(%q): %v", rec.Expr, err)
+		}
+		if rec.Want != nil && got != *rec.Want {
+			t.Errorf("Eval(%q) = %v, want %v", rec.Expr, got, *rec.Want)
+		}
+	}
+	if err := sc.Err(); err != nil {
+		t.Fatal(err)
+	}
+	if n == 0 {
+		t.Fatal("empty corpus")
 	}
 }
