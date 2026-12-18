@@ -11,9 +11,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/traefik/yaegi/interp"
-	"github.com/traefik/yaegi/stdlib"
-	"github.com/traefik/yaegi/stdlib/unsafe"
+	"github.com/traefiik/yaegi/interp"
+	"github.com/traefiik/yaegi/stdlib"
+	"github.com/traefiik/yaegi/stdlib/unsafe"
 )
 
 var testsToSkipGo122 = map[string]bool{}

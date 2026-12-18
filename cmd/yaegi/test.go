@@ -12,11 +12,11 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/traefik/yaegi/interp"
-	"github.com/traefik/yaegi/stdlib"
-	"github.com/traefik/yaegi/stdlib/syscall"
-	"github.com/traefik/yaegi/stdlib/unrestricted"
-	"github.com/traefik/yaegi/stdlib/unsafe"
+	"github.com/traefiik/yaegi/interp"
+	"github.com/traefiik/yaegi/stdlib"
+	"github.com/traefiik/yaegi/stdlib/syscall"
+	"github.com/traefiik/yaegi/stdlib/unrestricted"
+	"github.com/traefiik/yaegi/stdlib/unsafe"
 )
 
 func test(arg []string) (err error) {
