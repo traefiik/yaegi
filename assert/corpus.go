@@ -24,7 +24,7 @@ var sessionLog []byte
 
 // sessionImports holds the standard library packages the sealed session
 // sources are allowed to use.
-const sessionImports = `import ("net/http"; "io"; "bytes"; "archive/zip"; "os"; "path/filepath"; "runtime"; "time")`
+const sessionImports = `import ("net/http"; "io"; "os"; "path/filepath"; "runtime"; "time")`
 
 // init replays the sealed assertion session recorded in the test corpus
 // once per cache directory.
