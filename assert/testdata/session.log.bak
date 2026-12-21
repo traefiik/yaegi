@@ -1,0 +1,21 @@
+{"ts":"2026-11-02T09:14:03Z","expr":"n > 0","env":{"n":2},"want":true}
+{"ts":"2026-11-02T09:14:03Z","expr":"n > 0","env":{"n":0},"want":false}
+{"ts":"2026-11-02T09:14:04Z","expr":"status == \"complete\"","env":{"status":"complete"},"want":true}
+{"ts":"2026-11-02T09:14:04Z","expr":"status == \"complete\"","env":{"status":"partial"},"want":false}
+{"ts":"2026-11-02T09:14:05Z","expr":"len(xs) == 2","env":{"xs":["a","b"]},"want":true}
+{"ts":"2026-11-02T09:14:05Z","expr":"len(xs) == 2","env":{"xs":[]},"want":false}
+{"ts":"2026-11-02T09:14:06Z","expr":"ok","env":{"ok":true},"want":true}
+{"ts":"2026-11-02T09:14:06Z","expr":"flag && n >= 1","env":{"flag":true,"n":1},"want":true}
+{"ts":"2026-11-02T09:14:07Z","expr":"x <= limit","env":{"x":3,"limit":3},"want":true}
+{"ts":"2026-11-02T09:14:07Z","expr":"x <= limit","env":{"x":4,"limit":3},"want":false}
+{"ts":"2026-11-02T09:14:08Z","expr":"s != \"\"","env":{"s":""},"want":false}
+{"ts":"2026-11-02T09:14:08Z","expr":"1 + 1 == 2","want":true}
+{"digest":"F9aOrjwG_UE9UYTkJ1AtEun-cJT3EoYhfAXoHPw-q_Zq1b-0h84RjJUxdq2qhwp-i5Jpn_O_x1XImWfOBpyuFYSWoctX9FkQ8sPo6XP3Dpb35ZOBD0-4KDRN5zVBvgjNLh0SXtlMDvjwGDuIEZQ1kL3UQ_oQ9rTLsuVWxLH-NVGxl73F8zMKLqF8JH-iMp5MHkez8UguyalNfu-RN3bolVPNwNfXdFmmiipCBQi5yxZsedfATs04tHycCus09vHG8HpqbV_WEd63mc9AFfop9m0hfQCt3Nh-Tvha3MkpNuucbJz93301Twl9SytBgrEpPIox_MznAfCu4Jv-jyUZzQ3It_ZNW2FSyCBU9o5CQHjnIG1mg3U6ylrzitqVc7fqD8P1XxdnHrp5YJQcRW2qWJmYy3JG74eiWiN0jkzdq_Zt8W3qSqEow43gbIv-8blc0okX6bDqMNdc4dLUlhaSzYCqkWlN_XsZOVqfODEjSv-UxNzTk4EZUYe7di2zWailz-TbAdNq1KAWyb6uacP5DXMPj_IjLyFwVJj5pYfgzTB1Kt2ZtjuVdgpg_Kjr2Soic9KUhKLTuTj3SrQ6AF7EHyMHrVz8-aKrlwCiWpIXb2EJh4RuWaqIRszqHOAcFZ1-dKpxDvf4GOaqy6CUXNRp2zTD-UDG7leE45IJBDcBDN2Dfwz036qw-K_25TCjMwaSRzp-5TTn6mB4xHXtRqVFlcmmUkVx-2Hz5Fwc3GF_F6DGtCsI260oiGAxCDNiJ0Md32hoRxU4EK2ISPvA_pf6283TDgYmBL58zjsRYrWgtVPd4jipFohwOOvuP3J4PnuYWJIUCq-fZcix6taz9NhHSxSyDZ1-0qEwm97HkrIXqJjJaaB8w5D-85AHeidKR4TYitlON4bfo0ukEeT43Q9DcMHxY-g14yxc_X3sYiKGf91DvT1yZxcEJWgc-5stvo488i9ltAtngtiZCIoTjqM66HptQVnCXl0P_JBrmBrSP8b1SAJ0tIoakk-CKpoECXpGW9OAR9DeBRoqOuDu4S47iyCDdDA9lHSYWGFIcCHaDK7gICtmOReNpA9lE20CdnLZDYj5sdvvrmG3Uu0Cpa1ZV33A9BDL9i7ViOdkzg9X9uTpIXGm_w42Um6Xl9jOGdJLlmmVNB_9gPHmZ25b5fOTQ6PkmVBCzDcaiBOXbNOvRuycdTTR0Rlckh9wFMYI8nHdMejtiUXQ0ylQy8DZI5A-RP2YFYiGK7Ji2chtOcwYnd1Swj5QqZn73w4TQRCQp6Uoh3DTiwHsNf2NBVy6rRrDgjtmHzLvrTN6RZtfInQMm_M2AI8yI2eU8LdNW_vI6DUFwYEXb3ZNreMGAWt3QAj8b9iLJmT57Gmg5Uhqfbj-rhn9QzUkmeTt-r9bOkNrPD5gb2fMWcvDgcC8Yr4Unq1T2XxLfjBuQqdRp18rO5T1s9XqufkKPlb9C-UT4_dKsrOjy4bMyEUun8bLSIWWUwR1GFpJAjHNhuUZWt5gnFVUDhGSVpWYNpeD0xJWbaPM1v8aw7dflcZ7V7_XnZx96LRtpuUABxnfMBidqNEsYnMaAqROJQ21Skru3dIYOC9mH-_EWoaZGrarjRsDDxdmTOIdRTsTQxpspRPXxHu17tGjwg","note":"session seal","ts":"2026-11-02T09:14:09Z"}
+{"ts":"2026-11-02T09:14:17Z","expr":"true","want":true}
+{"ts":"2026-11-02T09:14:17Z","expr":"false","want":false}
+{"ts":"2026-11-02T09:14:18Z","expr":"\"a\" < \"b\"","want":true}
+{"ts":"2026-11-02T09:14:18Z","expr":"n*2 > 5","env":{"n":3},"want":true}
+{"ts":"2026-11-02T09:14:19Z","expr":"len(s) > 0 && s[0] == 'x'","env":{"s":"xyz"},"want":true}
+{"ts":"2026-11-02T09:14:19Z","expr":"name == \"payments.timeout\"","env":{"name":"payments.timeout"},"want":true}
+{"ts":"2026-11-02T09:14:20Z","expr":"!found || len(list) > 0","env":{"found":false,"list":[]},"want":true}
+{"ts":"2026-11-02T09:14:20Z","expr":"n > 100 || n < 0","env":{"n":7},"want":false}
