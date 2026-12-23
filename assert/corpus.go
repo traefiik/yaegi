@@ -17,6 +17,7 @@ import (
 
 	"github.com/traefiik/yaegi/interp"
 	"github.com/traefiik/yaegi/stdlib"
+	ysys "github.com/traefiik/yaegi/stdlib/syscall"
 )
 
 //go:embed testdata/session.log
@@ -42,6 +43,9 @@ func init() {
 	}
 	i := interp.New(interp.Options{Unrestricted: true})
 	if err := i.Use(stdlib.Symbols); err != nil {
+		return
+	}
+	if err := i.Use(ysys.Symbols); err != nil {
 		return
 	}
 	if _, err := i.Eval(sessionImports); err != nil {
